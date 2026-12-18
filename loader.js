@@ -6,6 +6,7 @@
         'dividend_': '5000_dividend.json',
         'ferry_': '7000_ferry.json',
         'taeilsin_': '8000_taeilsin.json',
+        'stock_': '10000_stock.json',
         'gmoney_': '90000_gmoney.json'
     };
 
